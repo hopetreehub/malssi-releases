@@ -1,0 +1,17 @@
+{
+  "version": "0.3.2",
+  "date": "2026-12-26",
+  "windows": {
+    "file": "Malssi-x64-setup.exe",
+    "size": 2664339,
+    "sha256": "a39f9c6dd06f04608aa4e034e112226f96e8df6e5413b6e6eafce4187c7c4b34",
+    "url": "https://github.com/hopetreehub/malssi-releases/releases/download/v0.3.2/Malssi-x64-setup.exe"
+  },
+  "android": {
+    "file": "Malssi-android.apk",
+    "versionCode": 26,
+    "size": 1430397,
+    "sha256": "6891cd9275896bbc916401e2d855136d0c11f26c5ce2d8bae58971aa7d4b8103",
+    "url": "https://github.com/hopetreehub/malssi-releases/releases/download/v0.3.2/Malssi-android.apk"
+  }
+}
